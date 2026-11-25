@@ -1,16 +1,16 @@
 class Guava < Formula
   desc "Command-line interface for managing Guava agents and deployments"
   homepage "https://goguava.ai"
-  version "0.53.0"
+  version "0.54.0"
 
   on_macos do
     on_intel do
-      url "https://storage.googleapis.com/gridspace-guava-cli/cli/0.53.0/guava-darwin-x86_64"
-      sha256 "be4b68a0363a24a0a0e3c38c59068df112ba7ec3a721e642b43ddc76eb004c9f"
+      url "https://storage.googleapis.com/gridspace-guava-cli/cli/0.54.0/guava-darwin-x86_64"
+      sha256 "a3eced9d2059e7be0c94b5d242a5609861b9e28e9960cc7e31c5ea82e67fb394"
     end
     on_arm do
-      url "https://storage.googleapis.com/gridspace-guava-cli/cli/0.53.0/guava-darwin-aarch64"
-      sha256 "abc961c272fe5c8f90fdab585286332e95010c04ba0d0ccf52a347324a4ab9fe"
+      url "https://storage.googleapis.com/gridspace-guava-cli/cli/0.54.0/guava-darwin-aarch64"
+      sha256 "976727a39f5d72ace021121dfac3eb5428e4a63f288b6e093a167c785956647b"
     end
   end
 
